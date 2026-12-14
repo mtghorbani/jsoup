@@ -13,7 +13,7 @@ java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
 
 dependencies {
     compileOnly 'org.jspecify:jspecify:1.0.1'
-    compileOnly 'com.google.re2j:re2j:1.8'
+    compileOnly 'com.google.re2j:re2j:1.9'
     testImplementation platform('org.junit:junit-bom:5.14.4')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
@@ -22,7 +22,7 @@ dependencies {
     testImplementation 'io.netty:netty-codec-http'
     testImplementation 'io.netty:netty-handler'
     testImplementation 'org.jspecify:jspecify:1.0.1'
-    testImplementation 'com.google.re2j:re2j:1.8'
+    testImplementation 'com.google.re2j:re2j:1.9'
 }
 
 tasks.withType(JavaCompile).configureEach {
