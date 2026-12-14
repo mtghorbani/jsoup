@@ -17,7 +17,7 @@ dependencies {
     testImplementation platform('org.junit:junit-bom:5.14.4')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
-    testImplementation 'com.google.code.gson:gson:2.14.0'
+    testImplementation 'com.google.code.gson:gson:2.15.0'
     testImplementation platform('io.netty:netty-bom:4.2.17.Final')
     testImplementation 'io.netty:netty-codec-http'
     testImplementation 'io.netty:netty-handler'
